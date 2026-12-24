@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-labelledby="title desc">
+  <title id="title">Familles d’appareils numériques</title><desc id="desc">Ordinateur, tablette et téléphone illustrés côte à côte.</desc>
+  <rect width="720" height="340" rx="24" fill="#f2f7ff"/>
+  <g fill="none" stroke="#225ea8" stroke-width="10" stroke-linejoin="round">
+    <rect x="70" y="65" width="310" height="190" rx="12" fill="#dceaff"/>
+    <path d="M35 282h380l-30 24H65z" fill="#b9d5fb"/>
+    <rect x="460" y="48" width="145" height="220" rx="18" fill="#dceaff"/>
+    <circle cx="532" cy="245" r="7" fill="#225ea8"/>
+    <rect x="625" y="104" width="68" height="145" rx="13" fill="#c9f1ef" stroke="#0f8994"/>
+    <circle cx="659" cy="231" r="5" fill="#0f8994" stroke="#0f8994"/>
+  </g>
+  <g fill="#18324f" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="225" y="326">Ordinateur</text><text x="532" y="326">Tablette</text><text x="659" y="282">Téléphone</text>
+  </g>
+</svg>

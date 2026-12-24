@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Capteurs et actionneurs d’un robot</title><desc id="desc">Des capteurs reçoivent des informations et des actionneurs produisent des actions.</desc>
+  <rect width="720" height="400" rx="24" fill="#f2f7ff"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#18324f">
+    <rect x="270" y="95" width="180" height="180" rx="28" fill="#dceaff" stroke="#225ea8" stroke-width="7"/>
+    <rect x="310" y="132" width="100" height="70" rx="18" fill="#225ea8"/><circle cx="335" cy="165" r="9" fill="white"/><circle cx="385" cy="165" r="9" fill="white"/><path d="M325 224h90" stroke="#0f8994" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="288" cy="291" r="27" fill="#f0aa38" stroke="#a45f00" stroke-width="5"/><circle cx="432" cy="291" r="27" fill="#f0aa38" stroke="#a45f00" stroke-width="5"/>
+    <text x="360" y="68" font-size="23" font-weight="700">Robot</text>
+    <rect x="40" y="135" width="170" height="95" rx="14" fill="#d9f4ef" stroke="#0f8994" stroke-width="5"/><text x="125" y="177" font-size="21" font-weight="700">Capteurs</text><text x="125" y="205" font-size="16">reçoivent</text>
+    <rect x="510" y="135" width="170" height="95" rx="14" fill="#fff0cc" stroke="#c27600" stroke-width="5"/><text x="595" y="177" font-size="21" font-weight="700">Actionneurs</text><text x="595" y="205" font-size="16">agissent</text>
+    <path d="M210 182h55M455 182h55" stroke="#415b72" stroke-width="6"/><path d="m250 170 15 12-15 12m245-24-15 12 15 12" fill="none" stroke="#415b72" stroke-width="5"/>
+  </g>
+</svg>

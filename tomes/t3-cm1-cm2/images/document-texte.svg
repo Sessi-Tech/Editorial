@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Mettre en forme un document texte</title><desc id="desc">Une page organisée avec un titre, des lignes de texte et une illustration.</desc>
+  <rect width="720" height="400" rx="24" fill="#f3f8ff"/>
+  <rect x="180" y="30" width="360" height="340" rx="12" fill="white" stroke="#225ea8" stroke-width="6"/>
+  <rect x="225" y="72" width="220" height="25" rx="6" fill="#225ea8"/>
+  <path d="M225 125h270M225 150h270M225 175h190M225 205h120M225 230h120" stroke="#9db4cb" stroke-width="10" stroke-linecap="round"/>
+  <rect x="370" y="195" width="125" height="100" rx="8" fill="#d9f4ef" stroke="#0f8994" stroke-width="4"/>
+  <path d="m383 280 35-42 25 27 20-19 20 34z" fill="#0f8994"/>
+  <circle cx="463" cy="221" r="10" fill="#f0aa38"/>
+  <path d="M225 320h270" stroke="#c5d2df" stroke-width="4"/>
+</svg>

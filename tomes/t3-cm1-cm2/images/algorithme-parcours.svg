@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" role="img" aria-labelledby="title desc">
+  <title id="title">Algorithme de déplacement avec une condition</title><desc id="desc">Après une répétition de déplacements, le programme vérifie si un obstacle bloque le chemin. Oui : il s’arrête. Non : il avance.</desc>
+  <rect width="720" height="430" rx="24" fill="#f7f4ff"/>
+  <g fill="none" stroke="#6f4bb5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 88v28m0 74v35M280 235H170v52m270-52h110v52"/>
+    <path d="m348 105 12 14 12-14m-12 83 12 14 12-14m-210 67-10 18-10-18m230 0-10 18-10-18"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#25344a">
+    <rect x="270" y="28" width="180" height="60" rx="28" fill="#d9f4ef" stroke="#0f8994" stroke-width="5"/><text x="360" y="66" font-size="23" font-weight="700">Départ</text>
+    <rect x="230" y="118" width="260" height="72" rx="12" fill="#dceaff" stroke="#225ea8" stroke-width="5"/><text x="360" y="162" font-size="21" font-weight="700">Répéter 2 fois : avancer</text>
+    <path d="M360 198 440 235 360 272 280 235z" fill="#fff0cc" stroke="#c27600" stroke-width="5"/><text x="360" y="242" font-size="20" font-weight="700">Obstacle ?</text>
+    <rect x="55" y="290" width="230" height="72" rx="14" fill="#f5e7e8" stroke="#c45a62" stroke-width="5"/><text x="170" y="334" font-size="20" font-weight="700">Oui : s’arrêter</text>
+    <rect x="435" y="290" width="230" height="72" rx="14" fill="#d9f4ef" stroke="#0f8994" stroke-width="5"/><text x="550" y="334" font-size="20" font-weight="700">Non : avancer</text>
+    <text x="170" y="280" font-size="16" fill="#6f4bb5">Oui</text><text x="550" y="280" font-size="16" fill="#6f4bb5">Non</text>
+  </g>
+</svg>

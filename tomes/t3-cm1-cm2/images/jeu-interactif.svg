@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Fonctionnement d’un jeu éducatif</title><desc id="desc">Une réponse correcte donne un retour positif ; une réponse incorrecte propose un indice ou une nouvelle tentative.</desc>
+  <rect width="720" height="400" rx="24" fill="#fff8e8"/>
+  <g fill="none" stroke="#536b80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 190h50m-17-13 17 13-17 13M390 190h45v-95h38m-38 95v95h38"/>
+    <path d="m450 82 14 13-14 13m0 151 14 13-14 13"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-size="20" font-weight="700" fill="#27364b">
+    <rect x="35" y="140" width="145" height="100" rx="16" fill="#dceaff" stroke="#225ea8" stroke-width="5"/><text x="107" y="181">Question</text><text x="107" y="211" font-size="16">départ du jeu</text>
+    <path d="M300 120 390 190 300 260 210 190z" fill="#fff0cc" stroke="#c27600" stroke-width="5"/><text x="300" y="197">Réponse ?</text>
+    <rect x="480" y="52" width="205" height="86" rx="16" fill="#d9f4ef" stroke="#0f8994" stroke-width="5"/><text x="582" y="89">Oui : bravo !</text><text x="582" y="116" font-size="16">score + 1</text>
+    <rect x="480" y="252" width="205" height="86" rx="16" fill="#f5e7e8" stroke="#c45a62" stroke-width="5"/><text x="582" y="289">Non : indice</text><text x="582" y="316" font-size="16">réessayer</text>
+    <text x="462" y="76" font-size="16" fill="#536b80">correcte</text><text x="462" y="242" font-size="16" fill="#536b80">incorrecte</text>
+  </g>
+</svg>

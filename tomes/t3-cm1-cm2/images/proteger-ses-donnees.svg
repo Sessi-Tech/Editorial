@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="440" viewBox="0 0 520 440" role="img" aria-labelledby="title desc">
+  <title id="title">Protéger ses données personnelles</title><desc id="desc">Un cadenas protégé par un bouclier symbolise la sécurité des données.</desc>
+  <rect width="520" height="440" rx="28" fill="#eef8f7"/>
+  <path d="M260 52 405 105v103c0 92-57 145-145 185-88-40-145-93-145-185V105z" fill="#d9f4ef" stroke="#0f8994" stroke-width="12" stroke-linejoin="round"/>
+  <rect x="175" y="194" width="170" height="135" rx="18" fill="#225ea8"/>
+  <path d="M205 194v-38a55 55 0 0 1 110 0v38" fill="none" stroke="#225ea8" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="260" cy="249" r="14" fill="white"/><path d="M260 260v30" stroke="white" stroke-width="12" stroke-linecap="round"/>
+</svg>

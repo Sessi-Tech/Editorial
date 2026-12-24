@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Cycle de vie d’un appareil</title><desc id="desc">Matières premières, fabrication, utilisation puis réparation et réemploi.</desc>
+  <rect width="720" height="420" rx="24" fill="#f3f8f1"/>
+  <g fill="none" stroke="#39835a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M390 75c90 0 155 35 175 95"/><path d="m548 158 19 18 11-25"/><path d="M565 270c-40 62-100 90-170 84"/><path d="m416 342-23 12 20 16"/><path d="M260 343c-78-23-123-70-136-130"/><path d="m135 229-12-21-16 20"/><path d="M135 133c51-51 111-72 179-58"/><path d="m297 64 22 7-14-20"/></g>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#183b2c" font-size="22" font-weight="700">
+    <rect x="270" y="35" width="180" height="72" rx="14" fill="#e2f1d9" stroke="#39835a" stroke-width="4"/><text x="360" y="80">Fabrication</text>
+    <rect x="475" y="178" width="180" height="72" rx="14" fill="#dceaff" stroke="#225ea8" stroke-width="4"/><text x="565" y="223">Utilisation</text>
+    <rect x="270" y="310" width="180" height="72" rx="14" fill="#fff0cc" stroke="#c27600" stroke-width="4"/><text x="360" y="355">Réparer / réemployer</text>
+    <rect x="65" y="178" width="180" height="72" rx="14" fill="#f4e6d5" stroke="#a56c32" stroke-width="4"/><text x="155" y="223">Matières</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">Planifier une présentation en cinq diapositives</title><desc id="desc">Cinq diapositives résument l’ouverture, trois idées et la conclusion d’un exposé.</desc>
+  <rect width="720" height="400" rx="24" fill="#f8f4ff"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#27364b">
+    <g><rect x="35" y="105" width="115" height="165" rx="12" fill="white" stroke="#225ea8" stroke-width="5"/><rect x="48" y="120" width="89" height="30" rx="5" fill="#dceaff"/><path d="M52 175h80M52 195h62" stroke="#a9b9ca" stroke-width="7" stroke-linecap="round"/><text x="92" y="310" font-size="18" font-weight="700">1 · Titre</text></g>
+    <g><rect x="175" y="105" width="115" height="165" rx="12" fill="white" stroke="#0f8994" stroke-width="5"/><circle cx="232" cy="172" r="30" fill="#d9f4ef"/><path d="M200 235h64" stroke="#a9b9ca" stroke-width="7" stroke-linecap="round"/><text x="232" y="310" font-size="18" font-weight="700">2 · Idée</text></g>
+    <g><rect x="315" y="105" width="115" height="165" rx="12" fill="white" stroke="#c27600" stroke-width="5"/><path d="M340 230v-40h18v40m12 0v-68h18v68m12 0v-95h18v95" fill="#ffd77a" stroke="#c27600" stroke-width="3"/><text x="372" y="310" font-size="18" font-weight="700">3 · Exemple</text></g>
+    <g><rect x="455" y="105" width="115" height="165" rx="12" fill="white" stroke="#6f4bb5" stroke-width="5"/><path d="M475 160h75M475 185h60M475 210h68" stroke="#c9b9e8" stroke-width="8" stroke-linecap="round"/><text x="512" y="310" font-size="18" font-weight="700">4 · Bilan</text></g>
+    <g><rect x="595" y="105" width="90" height="165" rx="12" fill="white" stroke="#0f8994" stroke-width="5"/><path d="M614 170h52M614 195h42" stroke="#9dc9cc" stroke-width="8" stroke-linecap="round"/><text x="640" y="310" font-size="18" font-weight="700">5 · Fin</text></g>
+  </g>
+  <path d="M45 75h620" stroke="#a8b8c8" stroke-width="4" stroke-linecap="round"/>
+</svg>
