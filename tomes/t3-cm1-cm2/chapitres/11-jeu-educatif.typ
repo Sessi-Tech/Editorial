@@ -37,16 +37,24 @@
 ]
 
 #exercice(titre: "Préparer un quiz", solution: [
-  Réponse libre. Exemple : « Combien font 6 × 4 ? » Réponse attendue : 24. Bonne réponse : « Bravo ! » Mauvaise réponse : « Indice : 6 groupes de 4. »
+  Exemple : « Combien font 6 × 4 ? » \
+  Réponse attendue : 24. \
+  Bonne réponse : « Bravo ! » \
+  Mauvaise réponse : « Indice : 6 groupes de 4. »
 ])[
-  Écris deux questions sur un sujet étudié, une réponse attendue pour chacune et le retour prévu en cas de bonne ou de mauvaise réponse.
+  Écris deux questions sur un sujet étudié. \
+  Prépare une réponse attendue pour chacune. \
+  Indique le retour prévu en cas de bonne ou de mauvaise réponse.
   #lignes(n: 4)
 ]
 
 #exercice(titre: "Décrire les blocs", solution: [
-  Exemple : « Quand on clique sur le drapeau ; poser la question ; si la réponse est correcte, dire “Bravo !”, sinon dire “Essaie avec cet indice…” ». L'événement est le clic sur le drapeau ; la condition vérifie la réponse.
+  Exemple : « Quand on clique sur le drapeau ; poser la question ; si la réponse est correcte, dire “Bravo !”, sinon dire “Essaie avec cet indice…” ». \
+  Événement de départ : le clic sur le drapeau. \
+  Condition : elle vérifie la réponse.
 ])[
-  Décris un script de jeu qui pose une question, attend la réponse, puis félicite le joueur si elle est correcte et lui donne un indice sinon. Indique l'événement de départ et la condition.
+  Décris un script de jeu qui pose une question, attend la réponse, puis félicite le joueur si elle est correcte et lui donne un indice sinon. \
+  Indique l'événement de départ et la condition.
   #lignes(n: 4)
 ]
 

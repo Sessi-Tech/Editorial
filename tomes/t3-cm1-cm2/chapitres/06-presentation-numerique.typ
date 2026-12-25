@@ -39,16 +39,26 @@
 ]
 
 #exercice(titre: "Améliorer une diapositive", solution: [
-  Par exemple : remplacer le paragraphe par quelques mots-clés en caractères plus grands et garder un fond simple avec un bon contraste. On peut aussi supprimer les animations inutiles.
+  Remplacer le paragraphe par quelques mots-clés en caractères plus grands. \
+  Garder un fond simple avec un bon contraste et supprimer les animations inutiles.
 ])[
-  Une diapositive a un long paragraphe en petits caractères, trois couleurs de fond et plusieurs animations. Donne deux changements qui aideraient le public.
+  Une diapositive a un long paragraphe en petits caractères, trois couleurs de fond et plusieurs animations. \
+  Donne deux changements qui aideraient le public.
   #lignes(n: 3)
 ]
 
 #exercice(titre: "Remettre le plan en ordre", solution: [
-  Titre et question de départ, nourriture et fleurs, rôle des abeilles, puis conclusion. On peut aussi inverser les deux idées principales si le plan reste clair.
+  Titre et question de départ \
+  Nourriture et fleurs \
+  Rôle des abeilles \
+  Conclusion. \
+  On peut aussi inverser les deux idées principales si le plan reste clair.
 ])[
-  Pour un exposé sur les abeilles, classe ces parties : conclusion, titre et question de départ, rôle des abeilles, nourriture et fleurs.
+  Pour un exposé sur les abeilles, classe ces parties : \
+  conclusion \
+  titre et question de départ \
+  rôle des abeilles \
+  nourriture et fleurs.
   #lignes(n: 2)
 ]
 

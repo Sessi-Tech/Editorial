@@ -39,14 +39,20 @@
 ]
 
 #exercice(titre: "Comparer deux sources", solution: [
-  J'examinerais d'abord la page du musée, car son origine et sa date sont indiquées. Je vérifierais tout de même les informations dans une autre source fiable et je comparerais les dates et les explications.
+  J'examinerais d'abord la page du musée, car son origine et sa date sont indiquées. \
+  Je vérifierais tout de même les informations dans une autre source fiable et je comparerais les dates et les explications.
 ])[
-  Tu recherches des informations sur un animal. Une page ne donne ni auteur ni date ; une autre est publiée par un musée et indique sa date. Quelle page examinerais-tu d'abord ? Que vérifierais-tu encore ?
+  Tu recherches des informations sur un animal. Une page ne donne ni auteur ni date ; une autre est publiée par un musée et indique sa date. \
+  Quelle page examinerais-tu d'abord ? \
+  Que vérifierais-tu encore ?
   #lignes(n: 3)
 ]
 
 #exercice(titre: "Préparer une référence", solution: [
-  Titre : « Les oiseaux du jardin » ; auteur ou organisme : Musée des sciences ; date : 2024 ; ajouter l'adresse de la page si elle est utilisée en classe.
+  Titre : « Les oiseaux du jardin » \
+  Auteur ou organisme : Musée des sciences \
+  Date : 2024 \
+  Adresse de la page : à ajouter si elle est utilisée en classe.
 ])[
   Pour une page fictive appelée « Les oiseaux du jardin », écrite par le Musée des sciences en 2024, écris les éléments à noter pour retrouver et citer la source.
   #lignes(n: 2)

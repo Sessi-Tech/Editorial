@@ -47,16 +47,24 @@
 ]
 
 #exercice(titre: "Choisir un format", solution: [
-  Photographie : PNG ; enregistrement sonore : MP3 ; vidéo : MP4. D'autres formats peuvent aussi convenir selon le logiciel et l'usage.
+  Photographie : PNG \
+  Enregistrement sonore : MP3 \
+  Vidéo : MP4 \
+  D'autres formats peuvent aussi convenir selon le logiciel et l'usage.
 ])[
-  Associe chaque production à un format adapté : une photographie, un enregistrement sonore, une courte vidéo. Choisis parmi PNG, MP3 et MP4.
+  Associe chaque production à un format adapté (PNG, MP3 ou MP4) : \
+  une photographie \
+  un enregistrement sonore \
+  une courte vidéo.
   #lignes(n: 2)
 ]
 
 #exercice(titre: "Améliorer une prise de son", solution: [
-  Recommencer dans un endroit calme et parler assez près du microphone, sans crier. Puis écouter l'essai pour vérifier le résultat.
+  Recommencer dans un endroit calme et parler assez près du microphone, sans crier. \
+  Écouter l'essai pour vérifier le résultat.
 ])[
-  Dans l'enregistrement d'un récit, on entend une conversation en arrière-plan et la voix est très faible. Donne deux actions pour améliorer l'enregistrement.
+  Dans l'enregistrement d'un récit, on entend une conversation en arrière-plan et la voix est très faible. \
+  Donne deux actions pour améliorer l'enregistrement.
   #lignes(n: 2)
 ]
 

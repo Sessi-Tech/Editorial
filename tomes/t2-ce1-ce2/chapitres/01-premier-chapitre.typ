@@ -7,7 +7,7 @@
 ]
 
 #je-retiens[
-  L'essentiel en quelques lignes.
+  L’essentiel en quelques lignes.
 ]
 
 #exercice[

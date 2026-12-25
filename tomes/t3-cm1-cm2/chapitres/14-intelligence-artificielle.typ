@@ -39,16 +39,21 @@
 ]
 
 #exercice(titre: "Entraînement ou test ?", solution: [
-  Les 20 images nommées forment le jeu d'entraînement. Les 5 nouvelles images forment le jeu de test.
+  Les 20 images nommées forment le jeu d'entraînement. \
+  Les 5 nouvelles images forment le jeu de test.
 ])[
-  Un programme apprend avec 20 images d'animaux déjà nommées. Ensuite, on lui montre 5 nouvelles images pour voir s'il les classe correctement. Quelle partie est l'entraînement ? Quelle partie est le test ?
+  Un programme apprend avec 20 images d'animaux déjà nommées. Ensuite, on lui montre 5 nouvelles images pour voir s'il les classe correctement. \
+  Quelle partie est l'entraînement ? \
+  Quelle partie est le test ?
   #lignes(n: 2)
 ]
 
 #exercice(titre: "Une réponse à vérifier", solution: [
-  Je vérifie dans plusieurs sources fiables, par exemple un ouvrage documentaire et un site de musée ou d'organisme scientifique, puis je demande conseil à l'enseignant. Je ne reprends pas l'affirmation tant qu'elle n'est pas confirmée.
+  Je vérifie dans plusieurs sources fiables, par exemple un ouvrage documentaire et un site de musée ou d'organisme scientifique. \
+  Je demande conseil à l'enseignant et je ne reprends pas l'affirmation tant qu'elle n'est pas confirmée.
 ])[
-  Une IA affirme qu'un animal imaginaire vit dans une forêt réelle. Donne deux actions prudentes avant de reprendre cette affirmation dans un travail.
+  Une IA affirme qu'un animal imaginaire vit dans une forêt réelle. \
+  Donne deux actions prudentes avant de reprendre cette affirmation dans un travail.
   #lignes(n: 2)
 ]
 

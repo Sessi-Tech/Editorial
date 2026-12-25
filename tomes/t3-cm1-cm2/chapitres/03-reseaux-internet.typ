@@ -48,7 +48,10 @@
 ]
 
 #exercice(titre: "Remettre les étapes en ordre", solution: [
-  1. Tu écris le message. 2. Tu appuies sur envoyer. 3. Le réseau l’achemine. 4. Le destinataire le reçoit.
+  1. Tu écris le message. \
+  2. Tu appuies sur envoyer. \
+  3. Le réseau l’achemine. \
+  4. Le destinataire le reçoit.
 ])[
   Numérote de 1 à 4 le trajet simplifié d’un message :
   #table(columns: 2, inset: 4pt, stroke: 0.5pt + luma(180),

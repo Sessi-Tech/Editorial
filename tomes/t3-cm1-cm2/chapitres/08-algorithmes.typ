@@ -47,16 +47,22 @@
 ]
 
 #exercice(titre: "Repérer l'erreur", solution: [
-  Le robot s'arrête avant d'avoir avancé de deux cases. Correction : « avancer d'une case, avancer d'une case, s'arrêter » ou « répéter 2 fois : avancer d'une case ; puis s'arrêter ».
+  Le robot s'arrête avant d'avoir avancé de deux cases. \
+  Correction : « avancer d'une case, avancer d'une case, s'arrêter » ou « répéter 2 fois : avancer d'une case ; puis s'arrêter ».
 ])[
-  Un robot doit avancer de deux cases et s'arrêter. Sa procédure est : « avancer d'une case, s'arrêter, avancer d'une case ». Quel est le problème ? Propose une correction.
+  Un robot doit avancer de deux cases et s'arrêter. \
+  Sa procédure est : « avancer d'une case, s'arrêter, avancer d'une case ». \
+  Quel est le problème ? \
+  Propose une correction.
   #lignes(n: 3)
 ]
 
 #exercice(titre: "Écrire une procédure", solution: [
-  Exemple : « Répéter 3 fois : si la case à droite est libre, avancer à droite ; sinon, s'arrêter. Puis, si la case au-dessus est libre, avancer ; sinon, s'arrêter. » Les formulations peuvent varier si elles donnent des instructions claires et sûres.
+  Exemple : « Répéter 3 fois : si la case à droite est libre, avancer à droite ; sinon, s'arrêter. Puis, si la case au-dessus est libre, avancer ; sinon, s'arrêter. » \
+  Les formulations peuvent varier si elles donnent des instructions claires et sûres.
 ])[
-  Écris une suite d'instructions pour traverser un quadrillage de trois cases vers la droite, puis une case vers le haut. Ajoute une condition pour le cas où la case suivante est bloquée.
+  Écris une suite d'instructions pour traverser un quadrillage de trois cases vers la droite, puis une case vers le haut. \
+  Ajoute une condition pour le cas où la case suivante est bloquée.
   #lignes(n: 4)
 ]
 

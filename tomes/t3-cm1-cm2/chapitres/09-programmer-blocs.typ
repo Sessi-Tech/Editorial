@@ -41,16 +41,23 @@
 ]
 
 #exercice(titre: "Compléter un script", solution: [
-  « Quand la touche flèche droite est pressée » puis « avancer de 20 pas ». L'événement est la pression de la touche.
+  « Quand la touche flèche droite est pressée » \
+  « Avancer de 20 pas » \
+  L'événement est la pression de la touche.
 ])[
-  Un personnage doit avancer de 20 pas à chaque pression de la flèche droite. Écris les blocs dans l'ordre et indique l'événement déclencheur.
+  Un personnage doit avancer de 20 pas à chaque pression de la flèche droite. \
+  Écris les blocs dans l'ordre. \
+  Indique l'événement déclencheur.
   #lignes(n: 3)
 ]
 
 #exercice(titre: "Répéter et conditionner", solution: [
-  Exemple : « quand on clique sur le drapeau ; répéter 3 fois [bondir] ; dire “terminé” ». Pour la condition, on peut placer dans la répétition « si le personnage touche l'obstacle, alors s'arrêter, sinon bondir ». L'ordre des blocs doit correspondre au comportement souhaité.
+  Exemple : « quand on clique sur le drapeau ; répéter 3 fois [bondir] ; dire “terminé” ». \
+  Condition : dans la répétition, « si le personnage touche l'obstacle, alors s'arrêter, sinon bondir ». \
+  L'ordre des blocs doit correspondre au comportement souhaité.
 ])[
-  Décris en blocs un personnage qui fait trois bonds, puis dit « terminé ». Ajoute une condition : s'il touche un obstacle, il s'arrête.
+  Décris en blocs un personnage qui fait trois bonds, puis dit « terminé ». \
+  Ajoute une condition : s'il touche un obstacle, il s'arrête.
   #lignes(n: 4)
 ]
 

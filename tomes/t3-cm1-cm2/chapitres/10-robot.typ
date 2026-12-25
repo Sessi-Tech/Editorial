@@ -37,16 +37,23 @@
 ]
 
 #exercice(titre: "Capteur ou actionneur ?", solution: [
-  Le capteur de distance ou détecteur d'obstacle fournit l'information. Les moteurs des roues, qui sont des actionneurs, réalisent l'arrêt.
+  Le capteur de distance ou détecteur d'obstacle fournit l'information. \
+  Les moteurs des roues, qui sont des actionneurs, réalisent l'arrêt.
 ])[
-  Un robot reçoit l'information « obstacle devant » puis arrête ses roues. Quel élément fournit l'information ? Quels éléments réalisent l'action ?
+  Un robot reçoit l'information « obstacle devant » puis arrête ses roues. \
+  Quel élément fournit l'information ? \
+  Quels éléments réalisent l'action ?
   #lignes(n: 3)
 ]
 
 #exercice(titre: "Écrire une consigne", solution: [
-  Exemple : « Si la case devant est libre, avancer d'une case ; sinon, s'arrêter. Tourner à gauche. Répéter 2 fois : avancer d'une case. »
+  Exemple : « Si la case devant est libre, avancer d'une case ; sinon, s'arrêter. » \
+  « Tourner à gauche. » \
+  « Répéter 2 fois : avancer d'une case. »
 ])[
-  Sur une grille, un robot doit avancer d'une case, tourner à gauche, puis avancer de deux cases. Écris les instructions dans l'ordre et ajoute une condition si la première case est bloquée.
+  Sur une grille, un robot doit avancer d'une case, tourner à gauche, puis avancer de deux cases. \
+  Écris les instructions dans l'ordre. \
+  Ajoute une condition si la première case est bloquée.
   #lignes(n: 4)
 ]
 

@@ -4,7 +4,7 @@
 #   make t3               les 3 PDF du tome 3
 #   make cours            le livre de cours de tous les tomes
 #   make watch T=t3-cm1-cm2 V=cours    recompile à chaque sauvegarde
-#   make PDFOPTS="--pdf-standard a-2b"  PDF/A pour l'archivage
+#   make PDFOPTS="--pdf-standard a-2b"  PDF/A pour l’archivage
 #   make fonts | make clean | make help
 # ---------------------------------------------------------------
 TYPST     ?= typst

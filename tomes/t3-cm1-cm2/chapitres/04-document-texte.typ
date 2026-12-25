@@ -60,16 +60,21 @@
 ]
 
 #exercice(titre: "Choisir la bonne commande", solution: [
-  Elle sélectionne le paragraphe, le coupe (Ctrl+X), puis le colle (Ctrl+V) au nouvel endroit. Ctrl+Z annule une erreur.
+  Elle sélectionne le paragraphe, le coupe (Ctrl+X), puis le colle (Ctrl+V) au nouvel endroit. \
+  Ctrl+Z annule une erreur.
 ])[
-  Léa veut déplacer un paragraphe sans en garder de copie à son emplacement initial. Quelles commandes utilise-t-elle ? Donne aussi le raccourci pour annuler une erreur.
+  Léa veut déplacer un paragraphe sans en garder de copie à son emplacement initial. \
+  Quelles commandes utilise-t-elle ? \
+  Donne aussi le raccourci pour annuler une erreur.
   #lignes(n: 2)
 ]
 
 #exercice(titre: "Préparer une recette", solution: [
-  Un titre, une liste à puces pour les ingrédients et une liste numérotée pour les étapes, à suivre dans l'ordre.
+  Organisation : un titre, une liste à puces pour les ingrédients et une liste numérotée pour les étapes. \
+  Type de liste pour les étapes : une liste numérotée, à suivre dans l'ordre.
 ])[
-  Propose une organisation pour une recette : titre, ingrédients et étapes. Quel type de liste convient aux étapes ?
+  Propose une organisation pour une recette : titre, ingrédients et étapes. \
+  Quel type de liste convient aux étapes ?
   #lignes(n: 3)
 ]
 

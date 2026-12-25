@@ -49,16 +49,21 @@
 ]
 
 #exercice(titre: "Adresses et formule", solution: [
-  L'adresse est C4. La formule est `=A2+B2`.
+  L'adresse est C4. \
+  La formule est `=A2+B2`.
 ])[
-  Quelle est l'adresse de la cellule à la colonne C et à la ligne 4 ? Écris une formule qui additionne A2 et B2.
+  Quelle est l'adresse de la cellule à la colonne C et à la ligne 4 ? \
+  Écris une formule qui additionne A2 et B2.
   #lignes(n: 2)
 ]
 
 #exercice(titre: "Calculer une moyenne", solution: [
-  `=SOMME(B2:B5)` donne 14. `=MOYENNE(B2:B5)` donne 3,5.
+  `=SOMME(B2:B5)` donne 14. \
+  `=MOYENNE(B2:B5)` donne 3,5.
 ])[
-  Quatre groupes ont trouvé 2, 4, 3 et 5 objets à recycler. Écris une formule de tableur pour additionner les valeurs placées en B2 à B5, puis une formule pour leur moyenne.
+  Quatre groupes ont trouvé 2, 4, 3 et 5 objets à recycler. \
+  Écris une formule de tableur pour additionner les valeurs placées en B2 à B5. \
+  Écris une formule pour leur moyenne.
   #lignes(n: 2)
 ]
 

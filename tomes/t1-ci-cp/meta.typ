@@ -1,9 +1,9 @@
-// Métadonnées du tome : seul fichier à modifier pour changer l'identité du tome
+// Métadonnées du tome : seul fichier à modifier pour changer l’identité du tome
 #let meta = (
-  collection: "Initiation à l'informatique au primaire",
+  collection: "Initiation à l’informatique au primaire",
   tome: 1,
   niveau: "CI – CP",
-  titre: "Mon premier livre d'informatique",
+  titre: "Mon premier livre d’informatique",
   sous-titre: "Informatique au CI et au CP",
   auteur: "À compléter",
   version: "Version 0.1 — décembre 2026",

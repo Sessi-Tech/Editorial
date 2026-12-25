@@ -15,11 +15,13 @@
 ]
 
 #exercice(titre: "Système ou application ?", solution: [
-  Programme de dessin : A ; logiciel qui gère le démarrage : S.
+  Programme de dessin : A \
+  Logiciel qui gère le démarrage : S.
 ])[
   Écris *S* pour le système d’exploitation et *A* pour une application.
   #lignes(n: 2)
-  Un programme de dessin : (S / A)    Le logiciel qui gère le démarrage : (S / A)
+  Un programme de dessin : (S / A) \
+  Le logiciel qui gère le démarrage : (S / A)
 ]
 
 == Types de fichiers et extensions
@@ -30,7 +32,11 @@
 
 #activite(
   titre: "Classer les extensions",
-  solution: [Images : `dessin.png` ; documents : `histoire.odt`, `affiche.pdf` ; son : `musique.mp3`.],
+  solution: [
+    Images : `dessin.png` \
+    Documents : `histoire.odt`, `affiche.pdf` \
+    Son : `musique.mp3`.
+  ],
 )[
   Classe ces exemples en trois familles : `dessin.png`, `histoire.odt`, `musique.mp3`, `affiche.pdf`.
 ]

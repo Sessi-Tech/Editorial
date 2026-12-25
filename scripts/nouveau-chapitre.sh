@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Crée un chapitre vide et l'ajoute à la fin de contenu.typ du tome.
+# Crée un chapitre vide et l’ajoute à la fin de contenu.typ du tome.
 # Usage : scripts/nouveau-chapitre.sh t3-cm1-cm2 03 programmation "Programmer avec Scratch"
 set -euo pipefail
 
@@ -26,7 +26,7 @@ cat > "$fichier" <<EOF
 ]
 
 #je-retiens[
-  L'essentiel en quelques lignes.
+  L’essentiel en quelques lignes.
 ]
 
 #exercice[

@@ -44,7 +44,10 @@
 ]
 
 #exercice(titre: "Entrée ou sortie ?", solution: [
-  Clavier : entrée ; écran : sortie ; microphone : entrée ; haut-parleur : sortie.
+  Clavier : entrée \
+  Écran : sortie \
+  Microphone : entrée \
+  Haut-parleur : sortie.
 ])[
   Coche la meilleure réponse pour chaque appareil.
   #table(
@@ -83,7 +86,10 @@
 )
 
 #exercice(titre: "Remettre le trajet en ordre", solution: [
-  Entrée (1) ; traitement (2) ; stockage (3) ; sortie (4).
+  Entrée (1) \
+  Traitement (2) \
+  Stockage (3) \
+  Sortie (4).
 ])[
   Numérote les étapes de 1 à 4 :
   #table(columns: 2, inset: 4pt, stroke: 0.5pt + luma(180),

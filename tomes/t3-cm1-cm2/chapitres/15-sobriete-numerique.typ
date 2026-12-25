@@ -44,16 +44,26 @@
 ]
 
 #exercice(titre: "Choisir une action utile", solution: [
-  Éteindre l'appareil inutilisé ; demander à un adulte d'organiser une réparation ; voir avec un adulte s'il peut être réemployé ; ne pas manipuler la batterie et prévenir immédiatement un adulte.
+  Appareil inutilisé en classe : éteindre l'appareil. \
+  Tablette abîmée mais réparable : demander à un adulte d'organiser une réparation. \
+  Vieux appareil encore fonctionnel : voir avec un adulte s'il peut être réemployé. \
+  Batterie endommagée : ne pas manipuler la batterie et prévenir immédiatement un adulte.
 ])[
-  Associe chaque situation à une action : appareil inutilisé en classe ; tablette abîmée mais réparable ; vieux appareil encore fonctionnel ; batterie endommagée.
+  Associe chaque situation à une action : \
+  appareil inutilisé en classe \
+  tablette abîmée mais réparable \
+  vieux appareil encore fonctionnel \
+  batterie endommagée.
   #lignes(n: 3)
 ]
 
 #exercice(titre: "Un équilibre pour ma journée", solution: [
-  Réponse personnelle possible : lire ou jouer dehors sans écran ; se lever et regarder au loin pendant une pause. On valorise un choix réaliste adapté à l'élève.
+  Moment sans écran : lire ou jouer dehors. \
+  Pause utile : se lever et regarder au loin pendant une pause. \
+  On valorise un choix réaliste adapté à l'élève.
 ])[
-  Propose un moment sans écran et une pause utile lors d'une activité numérique. Il n'est pas nécessaire d'indiquer ton temps d'écran personnel.
+  Propose un moment sans écran et une pause utile lors d'une activité numérique. \
+  Il n'est pas nécessaire d'indiquer ton temps d'écran personnel.
   #lignes(n: 2)
 ]
 
