@@ -1,0 +1,112 @@
+# Charte éditoriale — Initiation à l’informatique au primaire
+
+## Objet et portée
+
+Cette charte fixe les principes pédagogiques de la collection. Elle concerne les
+trois tomes et leurs trois supports : livre de cours, cahier d’activités et guide
+de l’enseignant. Le tome 3 est actuellement le plus avancé ; les tomes 1 et 2
+restent des gabarits avec un chapitre modèle.
+
+La charte définit une architecture commune sans imposer la même longueur ni
+chaque rubrique à tous les chapitres. La pagination se règle après rédaction et
+maquette ; une cible de pages ne doit pas forcer la répétition ou le remplissage.
+
+## Architecture pédagogique
+
+Un chapitre accompagne l’élève dans un apprentissage actif :
+
+1. **Entrer dans le sujet** : situation concrète, question et représentations
+   initiales ;
+2. **Explorer** : observer, manipuler ou analyser un document, puis formuler des
+   hypothèses et confronter les résultats ;
+3. **Construire le savoir** : expliquer les notions, introduire le vocabulaire et
+   montrer des exemples ;
+4. **Mémoriser** : synthétiser les idées importantes avec du texte ou un schéma ;
+5. **S’entraîner et vérifier** : tâches graduées reliées aux objectifs ;
+6. **Réinvestir** : défi, projet ou situation nouvelle lorsque cela apporte une
+   réelle valeur pédagogique.
+
+Cette séquence est un repère, pas une liste de rubriques obligatoires. L’ordre
+peut varier si la progression reste intelligible et si l’évaluation mesure bien
+les apprentissages annoncés.
+
+### Rubriques de référence
+
+Employer les libellés du projet, en particulier :
+
+- ouverture et questionnement : `ouverture`, `je-m-interroge`, `je-revois`,
+  `je-cherche` ;
+- apports : `cours`, `je-me-documente`, `culture-sciences`, `mots-clefs`,
+  `definition`, `notion` ;
+- activités : `activite`, `atelier-sciences`, `manipulation`, `projet` ;
+- synthèse : `je-retiens`, `schema-bilan` ;
+- entraînement et réinvestissement : `je-me-teste`, `je-reussis`,
+  `je-mentraine`, `defi-scientifique` ;
+- aides : `astuce`, `attention`, `coup-de-pouce`.
+
+Les rubriques facultatives ne sont retenues que lorsqu’elles servent l’objectif
+du chapitre. « Je fais le point » est le bilan du module, hors numérotation des
+chapitres ; il figure dans le cahier et le guide, pas dans le cours.
+
+## Adaptation selon le niveau
+
+Les tâches progressent avec l’âge : d’abord reconnaître, nommer et suivre une
+procédure guidée ; ensuite organiser, produire et expliquer ; enfin choisir un
+outil, analyser, concevoir, tester et justifier ses choix. Ces orientations
+restent à aligner avec les programmes officiellement retenus.
+
+Pour les plus jeunes, privilégier des consignes courtes, des exemples visibles,
+la verbalisation accompagnée et des réponses accessibles (entourer, relier,
+dessiner ou dicter). Ne pas réduire pour autant l’apprentissage à une simple
+reconnaissance d’icônes : faire expliquer les actions et leurs effets.
+
+## Trois supports complémentaires
+
+| Support | Rôle | Contenu attendu |
+|---|---|---|
+| Livre de cours | Construire et expliquer les savoirs | Situations, apports, exemples, schémas et synthèses |
+| Cahier d’activités | Faire agir, s’entraîner et garder des traces | Consignes, tableaux, exercices, espaces de réponse et auto-évaluation |
+| Guide de l’enseignant | Préparer, conduire et ajuster l’enseignement | Intentions, prérequis, corrigés, difficultés, différenciation et remédiation |
+
+Une même activité peut alimenter plusieurs supports, mais son rendu doit y avoir
+une fonction claire. Les réponses attendues, solutions et remédiations sont
+réservées au guide ; les espaces de réponse vierges sont réservés au cahier.
+Le guide ne doit pas être une copie du cours : il doit apporter des indications
+utiles à la préparation et à la conduite de classe.
+
+## Alignement, évaluation et remédiation
+
+Chaque chapitre est préparé à partir d’une matrice d’alignement : objectif,
+activité d’apprentissage, preuve de réussite et remédiation. Exemple en culture
+numérique :
+
+| Objectif | Activité | Évaluation | Remédiation |
+|---|---|---|---|
+| Vérifier une information avant de la partager | Comparer l’auteur, la date et le contexte de plusieurs sources | L’élève cite au moins deux vérifications pertinentes et explique son choix | Reprendre une affirmation simple avec les questions « qui ? quand ? confirmé où ? » |
+
+Les objectifs sont formulés avec des actions observables. Les consignes et
+corrigés doivent correspondre exactement ; les critères de réussite d’un défi
+sont explicites. Une auto-évaluation peut distinguer « pas encore », « avec de
+l’aide » et « seul », sans remplacer l’observation des productions de l’élève.
+
+## Illustrations et ressources
+
+Chaque illustration doit clarifier une notion, montrer une relation ou aider à
+réaliser une tâche. Elle reçoit une légende utile, un chemin de ressource valide
+et des crédits exacts. Les exemples numériques et les consignes de sécurité
+restent adaptés à l’âge et au contexte matériel de la classe.
+
+## Architecture technique Typst
+
+- Écrire chaque chapitre une seule fois dans `tome-0X/chapitres/` ; les blocs
+  déterminent ce qui apparaît dans chaque support.
+- Garder `meta.typ` pour l’identité du tome, `contenu.typ` pour l’ordre des
+  modules, les dossiers `modules/` et `chapitres/` pour le contenu, et `lib/`
+  pour les composants partagés.
+- Utiliser les blocs documentés dans `documentation/nomenclature-blocs.md` et
+  respecter la matrice de `documentation/architecture/MATRICE_SUPPORTS.md`.
+- Traiter les rubriques ou fonctions signalées comme « proposées » dans les
+  documents d’architecture comme indisponibles tant qu’elles ne sont pas
+  implémentées et vérifiées dans `lib/`.
+- Compiler et relire les trois variantes avant publication ; une compilation
+  réussie ne remplace pas la vérification visuelle des PDF.

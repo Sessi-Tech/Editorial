@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Crée un chapitre vide et l’ajoute à la fin de contenu.typ du tome.
-# Usage : scripts/nouveau-chapitre.sh t3-cm1-cm2 03 programmation "Programmer avec Scratch"
+# Crée un chapitre vide dans un module et l’ajoute à la fin de celui-ci.
+# Usage : scripts/nouveau-chapitre.sh tome-03 16 citoyennete "Titre du chapitre"
+#         scripts/nouveau-chapitre.sh t3 16 citoyennete "Titre du chapitre"
 set -euo pipefail
 
 if [ $# -ne 4 ]; then
@@ -9,7 +10,13 @@ if [ $# -ne 4 ]; then
 fi
 
 tome=$1; num=$2; slug=$3; titre=$4
-dir="tomes/$tome"
+case "$tome" in
+  t1|t1-ci-cp) tome=tome-01 ;;
+  t2|t2-ce1-ce2) tome=tome-02 ;;
+  t3|t3-cm1-cm2) tome=tome-03 ;;
+esac
+
+dir="$tome"
 fichier="$dir/chapitres/$num-$slug.typ"
 
 [ -d "$dir" ] || { echo "Tome introuvable : $dir" >&2; exit 1; }
@@ -19,7 +26,23 @@ mkdir -p "$dir/chapitres"
 cat > "$fichier" <<EOF
 #import "/lib/blocs.typ": *
 
-= $titre
+= $titre <ch-$slug>
+
+#ouverture(accroche: "Accroche courte.", question: "Question générale ?")[
+  Présentation de la situation d’observation.
+]
+
+#je-m-interroge[
+  Questions d’observation et représentations initiales.
+]
+
+#je-cherche[
+  Documents, investigation et questions.
+]
+
+#je-me-documente[
+  Apport documentaire pour approfondir.
+]
 
 #cours[
   Texte du cours…
@@ -36,7 +59,12 @@ cat > "$fichier" <<EOF
 #solution[
   Corrigé…
 ]
+
+#note-enseignant[
+  Conseils de mise en œuvre.
+]
 EOF
 
-echo "#include \"chapitres/$num-$slug.typ\"" >> "$dir/contenu.typ"
-echo "Créé : $fichier (ajouté à $dir/contenu.typ)"
+echo "Créé : $fichier"
+echo "Ajoutez-le à la fin du module concerné dans $dir/modules/ avec :"
+echo "  #include \"../chapitres/$num-$slug.typ\""

@@ -3,11 +3,14 @@
 Déposer ici les fichiers `.ttf` / `.otf` utilisés par le projet, afin que la
 compilation donne le même résultat sur toutes les machines.
 
-Polices attendues par `lib/theme.typ` :
+Polices utilisées par `lib/styles.typ` :
 
-- **Lexend** (texte, conçue pour la lisibilité des jeunes lecteurs) – Google Fonts, licence OFL
-- **DejaVu Sans Mono** (code) – souvent déjà installée sur Linux
+- **Fredoka**, **Lexend** et **Nunito** : titres et texte, avec fallbacks ;
+- **DejaVu Sans** : fallback général et pictogrammes ;
+- **DejaVu Sans Mono** : code.
 
-Vérifier ce que Typst voit : `make fonts`.
-Pour changer de police, modifier `police-texte` dans `lib/theme.typ`.
-Si une police est introuvable, Typst émet un avertissement et utilise la suivante de la liste.
+Les fichiers de polices et leurs licences sont conservés dans ce dossier.
+Vérifier les polices reconnues par Typst avec `typst fonts --font-path fonts`
+ou `make fonts` depuis un environnement compatible avec le `Makefile`. Si une
+police est introuvable, Typst peut utiliser la suivante de la liste ; traiter
+les avertissements avant la publication.
