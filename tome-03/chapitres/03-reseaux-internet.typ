@@ -2,6 +2,8 @@
 
 = Découvrir les réseaux informatiques et Internet <ch-reseaux-internet>
 
+#figure(image("../ressources/images/reseau-local.svg", width: 76%), caption: [Les appareils d’un réseau local communiquent par l’intermédiaire du routeur])
+
 #ouverture(
   accroche: [
     Une imprimante partagée, un message envoyé à l’autre bout du monde : tout passe par des réseaux.
@@ -45,8 +47,6 @@
   pour échanger des informations ou partager une ressource.
 ]
 
-#figure(image("../ressources/images/reseau-local.svg", width: 76%), caption: [Les appareils d’un réseau local communiquent par l’intermédiaire du routeur])
-
 #je-cherche(titre: "Repérer les rôles dans un réseau")[
   Observe le schéma du réseau local. Réponds :
   - Quels appareils peuvent envoyer une information ?
@@ -58,7 +58,7 @@
   ]
 ]
 
-#activite(titre: "Repérer des connexions")[[Sur un dessin ou dans la salle, repère deux appareils qui peuvent être reliés au réseau local. Indique une ressource qu’ils pourraient partager.]]
+#activite(titre: "Repérer des connexions")[Sur un dessin ou dans la salle, repère deux appareils qui peuvent être reliés au réseau local. Indique une ressource qu’ils pourraient partager.]
 
 == Internet et Web
 

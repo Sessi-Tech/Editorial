@@ -43,7 +43,7 @@
   Une calculatrice, un ordinateur, une tablette et un téléphone sont des appareils numériques. Certains objets du quotidien, comme une montre ou une enceinte connectée, contiennent aussi un petit ordinateur. Chaque appareil est conçu pour plusieurs usages, mais tous peuvent recevoir, traiter et parfois conserver des informations.
 ]
 
-#activite(titre: "Comparer des appareils")[[Par groupes, observez ou nommez trois appareils numériques. Pour chacun, trouvez un usage et une information qu’il peut recevoir ou produire.]]
+#activite(titre: "Comparer des appareils")[Par groupes, observez ou nommez trois appareils numériques. Pour chacun, trouvez un usage et une information qu’il peut recevoir ou produire.]
 
 == Les composants : processeur, mémoire et stockage
 
@@ -172,7 +172,7 @@
   Pour travailler confortablement, assieds-toi correctement, pose les pieds au sol si possible et garde l’écran à une distance adaptée. Fais des pauses régulières en regardant au loin. Garde les mains propres et sèches, éloigne les boissons du matériel et demande de l’aide avant de brancher ou déplacer un appareil.
 ]
 
-#activite(titre: "Vérifier son installation")[[Avec l’enseignant, repère un geste qui protège le matériel et un réglage qui rend la posture plus confortable.]]
+#activite(titre: "Vérifier son installation")[Avec l’enseignant, repère un geste qui protège le matériel et un réglage qui rend la posture plus confortable.]
 
 #schema-bilan(titre: "Le trajet d’une information")[
   - *Entrée* : clavier, souris, microphone, appareil photo → l’information arrive dans l’appareil.

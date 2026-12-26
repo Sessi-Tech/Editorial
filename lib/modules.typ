@@ -16,6 +16,7 @@
   question: none,
 ) = {
   page(columns: 1)[
+    #metadata("Module " + str(n) + " — " + titre) <module-etiquette>
     #heading(level: 1, numbering: none)[Module #n — #titre]
     #if visuel != none {
       visuel

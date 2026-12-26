@@ -9,5 +9,6 @@
   version: "Édition 1.0 — décembre 2026",
   couleur: rgb("#2a7de1"),
   taille: 11pt,
+  etiquette-module: true,
   annexes: "/tome-03/annexes.typ",
 )

@@ -11,6 +11,7 @@
   let couleur = meta.couleur
   let accent-sombre = couleur.darken(18%)
   let accent-pale = couleur.lighten(92%)
+  let etiquette-module = meta.at("etiquette-module", default: false)
 
   set document(
     title: meta.titre + " — " + libelles.at(variante),
@@ -41,6 +42,31 @@
     paper: "a4",
     margin: (left: 2.2cm, right: 2cm, top: 2.2cm, bottom: 2cm),
     columns: colonnes,
+    background: if etiquette-module {
+      context {
+        let page-actuelle = here().page()
+        let marqueurs = query(<module-etiquette>)
+          .filter(m => m.location().page() <= page-actuelle)
+        if marqueurs.len() > 0 {
+          let etiquette = marqueurs.last().value
+          if etiquette != none {
+            place(top + left, dx: 0.22cm, dy: 0.55cm,
+              rotate(-90deg, reflow: true, box(
+                inset: (x: 5pt, y: 3pt),
+                fill: couleur,
+                radius: 2pt,
+                text(
+                  size: 7.5pt,
+                  weight: "bold",
+                  tracking: 0.35pt,
+                  fill: white,
+                )[#upper(etiquette)],
+              ))
+            )
+          }
+        }
+      }
+    } else { none },
     header: {
       set text(size: 8.5pt, fill: encre-douce)
       grid(columns: (1fr, auto),
@@ -64,6 +90,7 @@
   // --- Titres ---------------------------------------------------
   set heading(numbering: "1.1")
   show heading: set text(font: police-titre)
+  show heading: set par(justify: false)
 
   show heading.where(level: 1): it => {
     let out = counter("exercice").update(0)
@@ -88,6 +115,7 @@
         ]
       ]
       let suivants = query(selector(heading.where(level: 1)).after(it.location()))
+        .filter(h => h.location() != it.location())
       let sections = if suivants.len() > 0 {
         query(selector(heading.where(level: 2)).after(it.location()).before(suivants.first().location()))
       } else {
@@ -154,6 +182,7 @@
     header: none,
     footer: none,
   )[
+    #set par(justify: false)
     #set text(fill: white)
     #text(size: 9.5pt, weight: "bold", tracking: 1.2pt)[#upper(meta.collection)]
     #v(0.35cm)
@@ -193,25 +222,27 @@
   variante-state.update(variante)
 
   page(columns: 1)[
-    #text(font: police-titre, size: 20pt, weight: "bold", fill: couleur)[Comment utiliser ce manuel ?]
-    #v(0.15cm)
-    #text(size: 9.5pt, fill: encre-douce)[Les repères ci-dessous expliquent les principaux blocs. Leur présence dépend du support : cours, cahier d’activités ou guide de l’enseignant.]
-    #v(0.35cm)
-    #grid(columns: (1fr, 1fr), column-gutter: 9pt, row-gutter: 2pt,
-      boite("Ouverture / Je m’interroge", couleur-retiens, [La situation lance le chapitre ; les questions font émerger les idées de départ.], pictogramme: "◈"),
-      boite("Je revois / Mots-clés", couleur-astuce, [Un rappel des acquis et le vocabulaire utile pour comprendre la suite.], pictogramme: "#"),
-      boite("Je cherche / Activité", couleur-activite, [Observer, comparer, manipuler ou créer pour construire les apprentissages.], pictogramme: "⌕"),
-      boite("Cours / Documents", couleur-retiens, [Le cours explique les notions ; les documents et encadrés apportent des exemples.], pictogramme: "▤"),
-      boite("Je retiens / Schéma bilan", couleur-retiens, [Une synthèse pour retrouver les idées et relations essentielles.], pictogramme: "✓"),
-      boite("Je réussis / Je me teste", couleur-exercice, [Une tâche guidée puis une vérification pour voir ce qui est acquis.], pictogramme: "✎"),
-      boite("Je m’entraîne / Défi", couleur-activite, [S’exercer progressivement puis réinvestir les apprentissages dans un projet.], pictogramme: "★"),
-      boite("Astuce / Attention", couleur-astuce, [Une aide de méthode ou un point de vigilance à garder en tête.], pictogramme: "!"),
-      boite("Aides du guide", couleur-solution, [Corrigés et remédiations aident l’enseignant à accompagner les apprentissages.], pictogramme: "✓"),
-    )
+    #set par(justify: false)
+    #text(font: police-titre, size: 19pt, weight: "bold", fill: couleur)[Comment utiliser ce manuel ?]
+    #v(0.1cm)
+    #text(size: 9pt, fill: encre-douce)[Les repères ci-dessous expliquent les principaux blocs. Leur présence dépend du support : cours, cahier d’activités ou guide de l’enseignant.]
     #v(0.25cm)
-    #block(width: 100%, inset: 8pt, fill: accent-pale, stroke: (left: 3pt + couleur), radius: 3pt)[
-      #text(size: 9pt, weight: "bold", fill: accent-sombre)[Repères de navigation]
-      #v(2pt)
+    #grid(columns: (1fr, 1fr), column-gutter: 8pt, row-gutter: 7pt,
+      boite("Ouverture / Je m’interroge", couleur-retiens, [La situation lance le chapitre ; les questions font émerger les idées de départ.], pictogramme: "◈", compact: true),
+      boite("Je revois / Mots-clés", couleur-astuce, [Un rappel des acquis et le vocabulaire utile pour comprendre la suite.], pictogramme: "#", compact: true),
+      boite("Je cherche / Activité", couleur-activite, [Observer, comparer, manipuler ou créer pour construire les apprentissages.], pictogramme: "⌕", compact: true),
+      boite("Cours / Documents", couleur-retiens, [Le cours explique les notions ; les documents et encadrés apportent des exemples.], pictogramme: "▤", compact: true),
+      boite("Je retiens / Schéma bilan", couleur-retiens, [Une synthèse pour retrouver les idées et relations essentielles.], pictogramme: "✓", compact: true),
+      boite("Je réussis / Je me teste", couleur-exercice, [Une tâche guidée puis une vérification pour voir ce qui est acquis.], pictogramme: "✎", compact: true),
+      boite("Je m’entraîne / Défi", couleur-activite, [S’exercer progressivement puis réinvestir les apprentissages dans un projet.], pictogramme: "★", compact: true),
+      boite("Astuce / Attention", couleur-astuce, [Une aide de méthode ou un point de vigilance à garder en tête.], pictogramme: "!", compact: true),
+      boite("Aides du guide", couleur-solution, [Corrigés et remédiations aident l’enseignant à accompagner les apprentissages.], pictogramme: "✓", compact: true),
+    )
+    #v(0.2cm)
+    #block(width: 100%, breakable: false, inset: 7pt, fill: accent-pale, stroke: (left: 3pt + couleur), radius: 3pt)[
+      #text(size: 8.5pt, weight: "bold", fill: accent-sombre)[Repères de navigation]
+      #v(1pt)
+      #set text(size: 9pt)
       Les modules regroupent les chapitres autour d’un thème. « Je fais le point » est le bilan du module, dans le cahier et le guide. Au début de chaque chapitre, « Dans ce chapitre » annonce les parties qui suivent.
     ]
   ]
@@ -261,6 +292,7 @@
 
   if meta.at("annexes", default: none) != none {
     page(columns: 1)[
+      #metadata(none) <module-etiquette>
       #include meta.annexes
     ]
   }

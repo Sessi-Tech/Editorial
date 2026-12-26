@@ -10,44 +10,46 @@
 }
 
 // Cadre de base de la collection
-#let boite(titre, couleur, corps, breakable: false, pictogramme: "") = block(
+#let boite(titre, couleur, corps, breakable: false, pictogramme: "", compact: false) = block(
   width: 100%,
   breakable: breakable,
-  below: 10pt,
-  inset: 11pt,
-  radius: 5pt,
+  below: if compact { 0pt } else { 10pt },
+  inset: if compact { 7pt } else { 11pt },
+  radius: if compact { 4pt } else { 5pt },
   fill: couleur.lighten(92%),
   stroke: (
-    left: 3.5pt + couleur,
+    left: if compact { 3pt } else { 3.5pt } + couleur,
     top: 0.5pt + couleur.lighten(70%),
     right: 0.5pt + couleur.lighten(70%),
     bottom: 0.5pt + couleur.lighten(70%),
   ),
 )[
-  #grid(columns: (auto, 1fr), column-gutter: 9pt, align: horizon,
+  #set par(justify: false)
+  #grid(columns: (auto, 1fr), column-gutter: if compact { 6pt } else { 9pt }, align: horizon,
     box(
-      width: 1.7em,
-      height: 1.7em,
+      width: if compact { 1.35em } else { 1.7em },
+      height: if compact { 1.35em } else { 1.7em },
       fill: couleur,
-      radius: 4pt,
+      radius: if compact { 3pt } else { 4pt },
       align(center + horizon, text(
         font: police-picto,
-        size: 10pt,
+        size: if compact { 8.5pt } else { 10pt },
         weight: "bold",
         fill: white,
       )[#pictogramme]),
     ),
     text(
       font: police-titre,
-      size: 10.5pt,
+      size: if compact { 8.5pt } else { 10.5pt },
       weight: "bold",
-      tracking: 0.2pt,
+      tracking: if compact { 0.1pt } else { 0.2pt },
       fill: couleur.darken(20%),
     )[#upper(titre)],
   )
-  #v(6pt)
+  #v(if compact { 3pt } else { 6pt })
   #line(length: 100%, stroke: 0.4pt + couleur.lighten(60%))
-  #v(7pt)
+  #v(if compact { 4pt } else { 7pt })
+  #if compact { set text(size: 9pt) }
   #corps
 ]
 
